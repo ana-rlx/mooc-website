@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Smart Kids</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛡️ Cyber Smart Kids</h1>
+    <p>Learn how to stay safe online — the fun way!</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Welcome!</h2>
+      <p>
+        This mini-course will teach you how to stay safe while using the Internet.
+        You will learn about strong passwords, online tricks, and smart digital habits.
+      </p>
+    </section>
+
+    <section>
+      <h2>What You Will Learn</h2>
+      <ul>
+        <li>How to create strong passwords 🔐</li>
+        <li>How to spot fake messages 🎣</li>
+        <li>How to stay safe on social media 📱</li>
+        <li>How to be a smart digital citizen 🌍</li>
+      </ul>
+    </section>
+
+    <section>
+      <a href="module1/lesson1.html">
+        <button>Start the Course 🚀</button>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Cyber Smart Kids | Mini MOOC Project</p>
+  </footer>
+
+</body>
+</html>
